@@ -4,32 +4,50 @@
   weight = 10
 
 [[main]]
+  name = "Forge"
+  identifier = "forge"
+  weight = 20
+
+[[main]]
   name = "Projets"
   pageRef = "projects"
-  weight = 12
-
-[[main]]
-  name = "CV"
-  pageRef = "cv"
-  weight = 15
-
-[[main]]
-  name = "Veille"
-  pageRef = "tech-watch"
-  weight = 20
+  parent = "forge"
+  weight = 21
 
 [[main]]
   name = "Write-ups CTF"
   pageRef = "ctf-writeups"
-  weight = 25
+  parent = "forge"
+  weight = 22
+
+[[main]]
+  name = "Vigie"
+  identifier = "vigie"
+  weight = 30
+
+[[main]]
+  name = "Veille"
+  pageRef = "tech-watch"
+  parent = "vigie"
+  weight = 31
 
 [[main]]
   name = "Friday Fun Facts"
   pageRef = "fun-facts"
-  weight = 30
-
+  parent = "vigie"
+  weight = 32
 
 [[main]]
+  name = "Fiches"
+  pageRef = "fiches"
+  weight = 40
+
+[[main]]
+  name = "CV"
+  pageRef = "cv"
+  weight = 50
+
+[[footer]]
   name = "Contact"
   pageRef = "contact"
-  weight = 40
+  weight = 10
